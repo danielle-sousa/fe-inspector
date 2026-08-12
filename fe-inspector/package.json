@@ -10,7 +10,8 @@
   "dependencies": {
     "@oclif/core": "^4",
     "@oclif/plugin-help": "^6",
-    "@oclif/plugin-plugins": "^5"
+    "@oclif/plugin-plugins": "^5",
+    "@types/jest": "^30.0.0"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.2.1",
@@ -19,8 +20,9 @@
     "@oclif/prettier-config": "^0.2.1",
     "@oclif/test": "^4",
     "@types/chai": "^4",
-    "@types/mocha": "^10",
-    "@types/node": "^18",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^18.19.130",
+    "@typescript-eslint/typescript-estree": "^8.67.0",
     "chai": "^4",
     "eslint": "^9.39.5",
     "eslint-config-oclif": "^6",
